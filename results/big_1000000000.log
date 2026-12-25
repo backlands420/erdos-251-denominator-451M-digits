@@ -1,0 +1,12 @@
+N=1000000000: A_N built in 103.1s; p_N=22801763489, p_(N+1)=22801763513, next_prime(p_N)==p_(N+1) ok, 22 sampled primes ok
+  [reduce] 292075562 partial quotients in 548.4s; remainder bits 500000097,500000095
+N = 1000000000
+  p_(N+1) = 22801763513
+  q_min digits = 150514989
+  first20 = 31986930227958270730
+  last20  = 13983288934576347249
+  sha256[:16] = 6c161b167dc3788e
+  bits(q_min) = 499999970
+  found as: convergent p_292075603/q_292075603; 41 single Euclid steps scanned after the jump
+  CERTIFIED (Farey parents)
+  times: reduce 548.4s, scan+cert 587.9s, total 1275.1s

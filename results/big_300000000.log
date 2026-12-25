@@ -1,0 +1,12 @@
+N=300000000: A_N built in 27.3s; p_N=6461335109, p_(N+1)=6461335171, next_prime(p_N)==p_(N+1) ok, 4 sampled primes ok
+  [reduce] 87624542 partial quotients in 149.0s; remainder bits 150000096,150000093
+N = 300000000
+  p_(N+1) = 6461335171
+  q_min digits = 45154492
+  first20 = 10179094319792451493
+  last20  = 79034583551786016651
+  sha256[:16] = acfb821ad8722854
+  bits(q_min) = 149999973
+  found as: semiconvergent j=4 of a_87624587=11; 45 single Euclid steps scanned after the jump
+  CERTIFIED (Farey parents)
+  times: reduce 149.0s, scan+cert 133.0s, total 317.2s
